@@ -1,0 +1,35 @@
+{
+   "_comment": "nombre completo de la app",
+  "name": "Trivia de Ben 10", 
+
+    "_comment1": "nombre corto debajo del icono",
+  "short_name": "Ben 10 Trivia",
+
+   "_comment2": "archivo que abre el juego",
+  "start_url": "index.html",
+
+    "_comment3": "sin barras de navegador",
+  "display": "standalone",
+
+    "_comment4": "color de fondo al iniciar",
+  "background_color": "#006400",
+
+    "_comment5": "color del sistema",
+  "theme_color": "#00ff00",
+  
+    "_comment6": "orientación del juego",
+  "orientation": "portrait",
+  
+  "icons": [
+    {
+      "src": "Omnitrix_icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/ben10_icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
